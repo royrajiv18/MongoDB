@@ -6,3 +6,9 @@ BASIC CONCEPTS OF MONGODB & DB
 - MongoDB has flexible schema, not no-schema
 - DB - A collection of data stored and managed together
 - Schema - A blueprint that defines how data is organized inside a database
+- MongoDB stores data in BSON (Binary JSON).
+- BSON -it is a binary data format used by MongoDB to store and exchange documents
+- Embedding vs Referencing -
+   -- Embedding - Store related data inside the same document
+   -- Referencing - Store related data in separate collections and connect them using IDs
+
