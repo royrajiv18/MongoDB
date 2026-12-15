@@ -29,4 +29,5 @@ BASIC CONCEPTS OF MONGODB & DB
      - Consistency - data moves from one valida state to another valid state
      - Isolation - concurrent operations do not interfere in unsafe ways
      - Durability - committed data survives failures according to write concern guarantees
+- Idempotency - Same request repeated multiple times -> Same final state. It prevents inintended duplicate operations
 
