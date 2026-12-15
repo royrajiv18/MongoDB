@@ -11,4 +11,11 @@ BASIC CONCEPTS OF MONGODB & DB
 - Embedding vs Referencing -
    -- Embedding - Store related data inside the same document
    -- Referencing - Store related data in separate collections and connect them using IDs
+- Why MongoDB uses this model
+  -- flexible schemas
+  -- nested data structures
+  -- rapid iteration
+  -- horizontal scaling
+  -- JSON-friendly storage for APIs and web/mobile apps
+  --adaptable for structure changes
 
