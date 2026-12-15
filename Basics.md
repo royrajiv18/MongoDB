@@ -12,10 +12,21 @@ BASIC CONCEPTS OF MONGODB & DB
    -- Embedding - Store related data inside the same document
    -- Referencing - Store related data in separate collections and connect them using IDs
 - Why MongoDB uses this model
-  -- flexible schemas
-  -- nested data structures
-  -- rapid iteration
-  -- horizontal scaling
-  -- JSON-friendly storage for APIs and web/mobile apps
-  --adaptable for structure changes
+  - flexible schemas
+  - nested data structures
+  - rapid iteration
+  - horizontal scaling
+  - JSON-friendly storage for APIs and web/mobile apps
+  - adaptable for structure changes
+- Transactions and Isolation levels -
+   - group multiple read/write operations in a single logical unit of work, so that they either all succeed or all fail together.
+   - A transaction protects data consistency across multiple operations
+   - Isolation controls what other operations can see while a transaction is in progress
+- Atomicity vs transaction
+   - It guarantees atomicity at the single document level. That means if you update one document, the update either fully succeeds or fails
+   - ACID in Transactions - 
+     - Atomicity - all operations succeeds or none do
+     - Consistency - data moves from one valida state to another valid state
+     - Isolation - concurrent operations do not interfere in unsafe ways
+     - Durability - committed data survives failures according to write concern guarantees
 
